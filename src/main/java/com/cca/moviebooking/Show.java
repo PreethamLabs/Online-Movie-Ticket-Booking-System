@@ -16,7 +16,6 @@ public class Show {
         this.movie = movie;
         this.theatre = theatre;
         this.showTime = showTime;
-        // 8 standard seats and 4 premium seats for this sample application.
         for (int i = 1; i <= 8; i++) seats.add(new Seat("S" + i, false));
         for (int i = 1; i <= 4; i++) seats.add(new Seat("P" + i, true));
     }
